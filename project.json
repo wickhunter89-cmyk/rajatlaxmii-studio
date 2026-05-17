@@ -1,0 +1,28 @@
+{
+  "overview": "Rajatlaxmii Makeup Artist & Saloon — a luxurious, ultra-premium 3D animated website for a celebrity makeup artist based in Satara, Maharashtra. Features multi-page navigation, appointment booking, glass-morphism effects, and a premium beige/brown theme.",
+  "features": [
+    "Multi-page routing with 4 pages: Home, Portfolio Gallery, About/Story, Transformations/Bridal Lookbook",
+    "Appointment booking form with date/time selection and backend storage",
+    "Premium glass-morphism cards with blur and glow effects throughout",
+    "3D animated background objects, floating particles, and geometric shapes on all pages",
+    "Modern mobile-friendly hamburger navigation",
+    "Celebrity work highlights and testimonials",
+    "Full portfolio gallery with lightbox",
+    "Bridal lookbook with before/after showcases",
+    "Floating WhatsApp and Instagram buttons",
+    "Google Maps section with studio address"
+  ],
+  "category": "portfolio-booking",
+  "tags": [
+    "makeup-artist",
+    "beauty-salon",
+    "portfolio",
+    "appointment-booking",
+    "3d-animations",
+    "glass-morphism",
+    "luxury",
+    "bridal",
+    "premium"
+  ],
+  "last_updated": "2026-05-17T03:40:16.503Z"
+}

@@ -1,0 +1,28 @@
+type UpdateResult = 
+ variant {
+   err: text;
+   ok;
+ };
+type SubmitResult = 
+ variant {
+   err: text;
+   ok: nat;
+ };
+type Appointment = 
+ record {
+   createdAt: int;
+   date: text;
+   id: nat;
+   name: text;
+   phone: text;
+   "service": text;
+   status: text;
+   time: text;
+ };
+service : {
+  getAppointmentById: (id: nat) -> (opt Appointment) query;
+  getAppointments: () -> (vec Appointment) query;
+  submitAppointment: (name: text, phone: text, "service": text, date: 
+   text, time: text) -> (SubmitResult);
+  updateAppointmentStatus: (id: nat, status: text) -> (UpdateResult);
+}

@@ -1,0 +1,25 @@
+// Version: 1.0.0
+type Appointment__77617247 =
+  {
+    createdAt : Int;
+    date : Text;
+    id : Nat;
+    name : Text;
+    phone : Text;
+    service : Text;
+    status : Text;
+    time : Text
+  };
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable state :
+    {appointments : List__415060402<Appointment__77617247>; var nextId : Nat}
+};
